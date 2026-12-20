@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='utf-8'?>
+<OrderRequest>
+  <Header>
+    <OrderNumber>INV-26-008</OrderNumber>
+    <Date>2026-11-16</Date>
+    <Customer>Pixelau Test GmbH</Customer>
+    <Currency>EUR</Currency>
+    <CustomerID>CUST008</CustomerID>
+    <Site>DR</Site>
+    <Region>EU</Region>
+    <Workflow>STANDARD</Workflow>
+  </Header>
+  <Items>
+    <Item>
+      <Description>User training</Description>
+      <Amount>150.60</Amount>
+      <ProductCode>SRV010</ProductCode>
+    </Item>
+    <Item>
+      <Description>Release support</Description>
+      <Amount>181.85</Amount>
+      <ProductCode>SRV011</ProductCode>
+    </Item>
+    <Item>
+      <Description>Report generation</Description>
+      <Amount>213.10</Amount>
+      <ProductCode>SRV012</ProductCode>
+    </Item>
+    <Item>
+      <Description>Order data review</Description>
+      <Amount>244.35</Amount>
+      <ProductCode>SRV003</ProductCode>
+    </Item>
+  </Items>
+  <Summary>
+    <Subtotal>789.90</Subtotal>
+    <Discount>12.50</Discount>
+    <Net>777.40</Net>
+    <TaxRate>19%</TaxRate>
+    <Tax>147.71</Tax>
+    <Shipping>9.90</Shipping>
+    <Other>5.00</Other>
+    <Total>940.01</Total>
+  </Summary>
+  <Processing>
+    <Priority>NORMAL</Priority>
+    <ManualReview>true</ManualReview>
+  </Processing>
+</OrderRequest>

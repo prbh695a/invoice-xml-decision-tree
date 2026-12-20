@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='utf-8'?>
+<OrderRequest>
+  <Header>
+    <OrderNumber>INV-26-020</OrderNumber>
+    <Date>2026-12-16</Date>
+    <Customer>Voltquell Test GmbH</Customer>
+    <Currency>EUR</Currency>
+    <CustomerID>CUST015</CustomerID>
+    <Site>DR</Site>
+    <Region>EU</Region>
+    <Workflow>STANDARD</Workflow>
+  </Header>
+  <Items>
+    <Item>
+      <Description>User training</Description>
+      <Amount>136.95</Amount>
+      <ProductCode>SRV010</ProductCode>
+    </Item>
+    <Item>
+      <Description>Release support</Description>
+      <Amount>158.70</Amount>
+      <ProductCode>SRV011</ProductCode>
+    </Item>
+    <Item>
+      <Description>Report generation</Description>
+      <Amount>180.45</Amount>
+      <ProductCode>SRV012</ProductCode>
+    </Item>
+    <Item>
+      <Description>Archive recovery</Description>
+      <Amount>202.20</Amount>
+      <ProductCode>SRV001</ProductCode>
+    </Item>
+    <Item>
+      <Description>Schema audit</Description>
+      <Amount>223.95</Amount>
+      <ProductCode>SRV002</ProductCode>
+    </Item>
+    <Item>
+      <Description>Automation testing</Description>
+      <Amount>245.70</Amount>
+      <ProductCode>SRV005</ProductCode>
+    </Item>
+    <Item>
+      <Description>Interface validation</Description>
+      <Amount>267.45</Amount>
+      <ProductCode>SRV006</ProductCode>
+    </Item>
+    <Item>
+      <Description>Technical documentation</Description>
+      <Amount>289.20</Amount>
+      <ProductCode>SRV007</ProductCode>
+    </Item>
+    <Item>
+      <Description>Data migration review</Description>
+      <Amount>310.95</Amount>
+      <ProductCode>SRV008</ProductCode>
+    </Item>
+  </Items>
+  <Summary>
+    <Subtotal>2015.55</Subtotal>
+    <Discount>12.50</Discount>
+    <Net>2003.05</Net>
+    <TaxRate>19%</TaxRate>
+    <Tax>380.58</Tax>
+    <Shipping>0.00</Shipping>
+    <Other>0.00</Other>
+    <Total>2383.63</Total>
+  </Summary>
+  <Processing>
+    <Priority>HIGH</Priority>
+    <ManualReview>true</ManualReview>
+  </Processing>
+</OrderRequest>

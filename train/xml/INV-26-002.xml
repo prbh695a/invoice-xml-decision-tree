@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='utf-8'?>
+<OrderRequest>
+  <Header>
+    <OrderNumber>INV-26-002</OrderNumber>
+    <Date>2026-11-04</Date>
+    <Customer>Nexwald Test GmbH</Customer>
+    <Currency>EUR</Currency>
+    <CustomerID>CUST002</CustomerID>
+    <Site>DR</Site>
+    <Region>EU</Region>
+    <Workflow>STANDARD</Workflow>
+  </Header>
+  <Items>
+    <Item>
+      <Description>Template configuration</Description>
+      <Amount>108.30</Amount>
+      <ProductCode>SRV004</ProductCode>
+    </Item>
+    <Item>
+      <Description>Automation testing</Description>
+      <Amount>139.55</Amount>
+      <ProductCode>SRV005</ProductCode>
+    </Item>
+    <Item>
+      <Description>Interface validation</Description>
+      <Amount>170.80</Amount>
+      <ProductCode>SRV006</ProductCode>
+    </Item>
+  </Items>
+  <Summary>
+    <Subtotal>418.65</Subtotal>
+    <Discount>12.50</Discount>
+    <Net>406.15</Net>
+    <TaxRate>19%</TaxRate>
+    <Tax>77.17</Tax>
+    <Shipping>9.90</Shipping>
+    <Other>0.00</Other>
+    <Total>493.22</Total>
+  </Summary>
+  <Processing>
+    <Priority>NORMAL</Priority>
+    <ManualReview>true</ManualReview>
+  </Processing>
+</OrderRequest>

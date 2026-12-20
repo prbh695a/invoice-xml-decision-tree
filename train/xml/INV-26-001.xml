@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<OrderRequest>
+  <Header>
+    <OrderNumber>INV-26-001</OrderNumber>
+    <Date>2026-11-02</Date>
+    <Customer>Elbora Test GmbH</Customer>
+    <Currency>EUR</Currency>
+    <CustomerID>CUST001</CustomerID>
+    <Site>DR</Site>
+    <Region>EU</Region>
+    <Workflow>STANDARD</Workflow>
+  </Header>
+  <Items>
+    <Item>
+      <Description>Order data review</Description>
+      <Amount>101.25</Amount>
+      <ProductCode>SRV003</ProductCode>
+    </Item>
+    <Item>
+      <Description>Template configuration</Description>
+      <Amount>132.50</Amount>
+      <ProductCode>SRV004</ProductCode>
+    </Item>
+  </Items>
+  <Summary>
+    <Subtotal>233.75</Subtotal>
+    <Discount>0.00</Discount>
+    <Net>233.75</Net>
+    <TaxRate>19%</TaxRate>
+    <Tax>44.41</Tax>
+    <Shipping>0.00</Shipping>
+    <Other>0.00</Other>
+    <Total>278.16</Total>
+  </Summary>
+  <Processing>
+    <Priority>NORMAL</Priority>
+    <ManualReview>true</ManualReview>
+  </Processing>
+</OrderRequest>

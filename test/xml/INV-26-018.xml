@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='utf-8'?>
+<OrderRequest>
+  <Header>
+    <OrderNumber>INV-26-018</OrderNumber>
+    <Date>2026-12-14</Date>
+    <Customer>Hansevia Test GmbH</Customer>
+    <Currency>EUR</Currency>
+    <CustomerID>CUST013</CustomerID>
+    <Site>DR</Site>
+    <Region>EU</Region>
+    <Workflow>STANDARD</Workflow>
+  </Header>
+  <Items>
+    <Item>
+      <Description>Data migration review</Description>
+      <Amount>124.65</Amount>
+      <ProductCode>SRV008</ProductCode>
+    </Item>
+    <Item>
+      <Description>Workflow configuration</Description>
+      <Amount>146.40</Amount>
+      <ProductCode>SRV009</ProductCode>
+    </Item>
+    <Item>
+      <Description>User training</Description>
+      <Amount>168.15</Amount>
+      <ProductCode>SRV010</ProductCode>
+    </Item>
+    <Item>
+      <Description>Release support</Description>
+      <Amount>189.90</Amount>
+      <ProductCode>SRV011</ProductCode>
+    </Item>
+    <Item>
+      <Description>Report generation</Description>
+      <Amount>211.65</Amount>
+      <ProductCode>SRV012</ProductCode>
+    </Item>
+    <Item>
+      <Description>Archive recovery</Description>
+      <Amount>233.40</Amount>
+      <ProductCode>SRV001</ProductCode>
+    </Item>
+  </Items>
+  <Summary>
+    <Subtotal>1074.15</Subtotal>
+    <Discount>25.00</Discount>
+    <Net>1049.15</Net>
+    <TaxRate>19%</TaxRate>
+    <Tax>199.34</Tax>
+    <Shipping>0.00</Shipping>
+    <Other>0.00</Other>
+    <Total>1248.49</Total>
+  </Summary>
+  <Processing>
+    <Priority>HIGH</Priority>
+    <ManualReview>true</ManualReview>
+  </Processing>
+</OrderRequest>

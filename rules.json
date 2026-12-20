@@ -1,0 +1,109 @@
+{
+  "customers": {
+    "Elbora Test GmbH": {
+      "CustomerID": "CUST001",
+      "Site": "DR",
+      "Region": "EU",
+      "Workflow": "STANDARD"
+    },
+    "Nexwald Test GmbH": {
+      "CustomerID": "CUST002",
+      "Site": "DR",
+      "Region": "EU",
+      "Workflow": "STANDARD"
+    },
+    "Silvora Test GmbH": {
+      "CustomerID": "CUST003",
+      "Site": "DR",
+      "Region": "EU",
+      "Workflow": "STANDARD"
+    },
+    "Kernleaf Test GmbH": {
+      "CustomerID": "CUST004",
+      "Site": "DR",
+      "Region": "EU",
+      "Workflow": "STANDARD"
+    },
+    "Fluxhain Test GmbH": {
+      "CustomerID": "CUST005",
+      "Site": "DR",
+      "Region": "EU",
+      "Workflow": "STANDARD"
+    },
+    "Novafeld Test GmbH": {
+      "CustomerID": "CUST006",
+      "Site": "DR",
+      "Region": "EU",
+      "Workflow": "STANDARD"
+    },
+    "Lumora Test GmbH": {
+      "CustomerID": "CUST007",
+      "Site": "DR",
+      "Region": "EU",
+      "Workflow": "STANDARD"
+    },
+    "Pixelau Test GmbH": {
+      "CustomerID": "CUST008",
+      "Site": "DR",
+      "Region": "EU",
+      "Workflow": "STANDARD"
+    },
+    "Vektorsee Test GmbH": {
+      "CustomerID": "CUST009",
+      "Site": "DR",
+      "Region": "EU",
+      "Workflow": "STANDARD"
+    },
+    "Cirquon Test GmbH": {
+      "CustomerID": "CUST010",
+      "Site": "DR",
+      "Region": "EU",
+      "Workflow": "STANDARD"
+    },
+    "Isarbyte Test GmbH": {
+      "CustomerID": "CUST011",
+      "Site": "DR",
+      "Region": "EU",
+      "Workflow": "STANDARD"
+    },
+    "Albenox Test GmbH": {
+      "CustomerID": "CUST012",
+      "Site": "DR",
+      "Region": "EU",
+      "Workflow": "STANDARD"
+    },
+    "Hansevia Test GmbH": {
+      "CustomerID": "CUST013",
+      "Site": "DR",
+      "Region": "EU",
+      "Workflow": "STANDARD"
+    },
+    "Kiefernix Test GmbH": {
+      "CustomerID": "CUST014",
+      "Site": "DR",
+      "Region": "EU",
+      "Workflow": "STANDARD"
+    },
+    "Voltquell Test GmbH": {
+      "CustomerID": "CUST015",
+      "Site": "DR",
+      "Region": "EU",
+      "Workflow": "STANDARD"
+    }
+  },
+  "products": {
+    "Archive recovery": "SRV001",
+    "Schema audit": "SRV002",
+    "Order data review": "SRV003",
+    "Template configuration": "SRV004",
+    "Automation testing": "SRV005",
+    "Interface validation": "SRV006",
+    "Technical documentation": "SRV007",
+    "Data migration review": "SRV008",
+    "Workflow configuration": "SRV009",
+    "User training": "SRV010",
+    "Release support": "SRV011",
+    "Report generation": "SRV012"
+  },
+  "threshold": "1000"
+}

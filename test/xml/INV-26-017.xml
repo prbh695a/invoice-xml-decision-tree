@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='utf-8'?>
+<OrderRequest>
+  <Header>
+    <OrderNumber>INV-26-017</OrderNumber>
+    <Date>2026-12-13</Date>
+    <Customer>Albenox Test GmbH</Customer>
+    <Currency>EUR</Currency>
+    <CustomerID>CUST012</CustomerID>
+    <Site>DR</Site>
+    <Region>EU</Region>
+    <Workflow>STANDARD</Workflow>
+  </Header>
+  <Items>
+    <Item>
+      <Description>Technical documentation</Description>
+      <Amount>118.50</Amount>
+      <ProductCode>SRV007</ProductCode>
+    </Item>
+    <Item>
+      <Description>Data migration review</Description>
+      <Amount>140.25</Amount>
+      <ProductCode>SRV008</ProductCode>
+    </Item>
+    <Item>
+      <Description>Workflow configuration</Description>
+      <Amount>162.00</Amount>
+      <ProductCode>SRV009</ProductCode>
+    </Item>
+    <Item>
+      <Description>User training</Description>
+      <Amount>183.75</Amount>
+      <ProductCode>SRV010</ProductCode>
+    </Item>
+  </Items>
+  <Summary>
+    <Subtotal>604.50</Subtotal>
+    <Discount>12.50</Discount>
+    <Net>592.00</Net>
+    <TaxRate>19%</TaxRate>
+    <Tax>112.48</Tax>
+    <Shipping>9.90</Shipping>
+    <Other>0.00</Other>
+    <Total>714.38</Total>
+  </Summary>
+  <Processing>
+    <Priority>NORMAL</Priority>
+    <ManualReview>true</ManualReview>
+  </Processing>
+</OrderRequest>

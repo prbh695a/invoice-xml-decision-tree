@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='utf-8'?>
+<OrderRequest>
+  <Header>
+    <OrderNumber>INV-26-003</OrderNumber>
+    <Date>2026-11-06</Date>
+    <Customer>Silvora Test GmbH</Customer>
+    <Currency>EUR</Currency>
+    <CustomerID>CUST003</CustomerID>
+    <Site>DR</Site>
+    <Region>EU</Region>
+    <Workflow>STANDARD</Workflow>
+  </Header>
+  <Items>
+    <Item>
+      <Description>Automation testing</Description>
+      <Amount>115.35</Amount>
+      <ProductCode>SRV005</ProductCode>
+    </Item>
+    <Item>
+      <Description>Interface validation</Description>
+      <Amount>146.60</Amount>
+      <ProductCode>SRV006</ProductCode>
+    </Item>
+    <Item>
+      <Description>Technical documentation</Description>
+      <Amount>177.85</Amount>
+      <ProductCode>SRV007</ProductCode>
+    </Item>
+    <Item>
+      <Description>Data migration review</Description>
+      <Amount>209.10</Amount>
+      <ProductCode>SRV008</ProductCode>
+    </Item>
+  </Items>
+  <Summary>
+    <Subtotal>648.90</Subtotal>
+    <Discount>25.00</Discount>
+    <Net>623.90</Net>
+    <TaxRate>19%</TaxRate>
+    <Tax>118.54</Tax>
+    <Shipping>0.00</Shipping>
+    <Other>0.00</Other>
+    <Total>742.44</Total>
+  </Summary>
+  <Processing>
+    <Priority>NORMAL</Priority>
+    <ManualReview>true</ManualReview>
+  </Processing>
+</OrderRequest>

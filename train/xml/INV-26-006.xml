@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<OrderRequest>
+  <Header>
+    <OrderNumber>INV-26-006</OrderNumber>
+    <Date>2026-11-12</Date>
+    <Customer>Novafeld Test GmbH</Customer>
+    <Currency>EUR</Currency>
+    <CustomerID>CUST006</CustomerID>
+    <Site>DR</Site>
+    <Region>EU</Region>
+    <Workflow>STANDARD</Workflow>
+  </Header>
+  <Items>
+    <Item>
+      <Description>Data migration review</Description>
+      <Amount>136.50</Amount>
+      <ProductCode>SRV008</ProductCode>
+    </Item>
+    <Item>
+      <Description>Workflow configuration</Description>
+      <Amount>167.75</Amount>
+      <ProductCode>SRV009</ProductCode>
+    </Item>
+  </Items>
+  <Summary>
+    <Subtotal>304.25</Subtotal>
+    <Discount>25.00</Discount>
+    <Net>279.25</Net>
+    <TaxRate>19%</TaxRate>
+    <Tax>53.06</Tax>
+    <Shipping>9.90</Shipping>
+    <Other>0.00</Other>
+    <Total>342.21</Total>
+  </Summary>
+  <Processing>
+    <Priority>NORMAL</Priority>
+    <ManualReview>true</ManualReview>
+  </Processing>
+</OrderRequest>

@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<OrderRequest>
+  <Header>
+    <OrderNumber>INV-26-004</OrderNumber>
+    <Date>2026-11-08</Date>
+    <Customer>Kernleaf Test GmbH</Customer>
+    <Currency>EUR</Currency>
+    <CustomerID>CUST004</CustomerID>
+    <Site>DR</Site>
+    <Region>EU</Region>
+    <Workflow>STANDARD</Workflow>
+  </Header>
+  <Items>
+    <Item>
+      <Description>Interface validation</Description>
+      <Amount>122.40</Amount>
+      <ProductCode>SRV006</ProductCode>
+    </Item>
+    <Item>
+      <Description>Technical documentation</Description>
+      <Amount>153.65</Amount>
+      <ProductCode>SRV007</ProductCode>
+    </Item>
+    <Item>
+      <Description>Data migration review</Description>
+      <Amount>184.90</Amount>
+      <ProductCode>SRV008</ProductCode>
+    </Item>
+    <Item>
+      <Description>Workflow configuration</Description>
+      <Amount>216.15</Amount>
+      <ProductCode>SRV009</ProductCode>
+    </Item>
+    <Item>
+      <Description>User training</Description>
+      <Amount>247.40</Amount>
+      <ProductCode>SRV010</ProductCode>
+    </Item>
+  </Items>
+  <Summary>
+    <Subtotal>924.50</Subtotal>
+    <Discount>0.00</Discount>
+    <Net>924.50</Net>
+    <TaxRate>19%</TaxRate>
+    <Tax>175.66</Tax>
+    <Shipping>9.90</Shipping>
+    <Other>0.00</Other>
+    <Total>1110.06</Total>
+  </Summary>
+  <Processing>
+    <Priority>NORMAL</Priority>
+    <ManualReview>true</ManualReview>
+  </Processing>
+</OrderRequest>

@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='utf-8'?>
+<OrderRequest>
+  <Header>
+    <OrderNumber>INV-26-011</OrderNumber>
+    <Date>2026-12-02</Date>
+    <Customer>Isarbyte Test GmbH</Customer>
+    <Currency>EUR</Currency>
+    <CustomerID>CUST011</CustomerID>
+    <Site>DR</Site>
+    <Region>EU</Region>
+    <Workflow>STANDARD</Workflow>
+  </Header>
+  <Items>
+    <Item>
+      <Description>Archive recovery</Description>
+      <Amount>179.95</Amount>
+      <ProductCode>SRV001</ProductCode>
+    </Item>
+  </Items>
+  <Summary>
+    <Subtotal>179.95</Subtotal>
+    <Discount>0.00</Discount>
+    <Net>179.95</Net>
+    <TaxRate>19%</TaxRate>
+    <Tax>34.19</Tax>
+    <Shipping>0.00</Shipping>
+    <Other>0.00</Other>
+    <Total>214.14</Total>
+  </Summary>
+  <Processing>
+    <Priority>NORMAL</Priority>
+    <ManualReview>true</ManualReview>
+  </Processing>
+</OrderRequest>

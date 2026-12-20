@@ -1,0 +1,64 @@
+<?xml version='1.0' encoding='utf-8'?>
+<OrderRequest>
+  <Header>
+    <OrderNumber>INV-26-014</OrderNumber>
+    <Date>2026-12-08</Date>
+    <Customer>Kiefernix Test GmbH</Customer>
+    <Currency>EUR</Currency>
+    <CustomerID>CUST014</CustomerID>
+    <Site>DR</Site>
+    <Region>EU</Region>
+    <Workflow>STANDARD</Workflow>
+  </Header>
+  <Items>
+    <Item>
+      <Description>Interface validation</Description>
+      <Amount>201.10</Amount>
+      <ProductCode>SRV006</ProductCode>
+    </Item>
+    <Item>
+      <Description>Technical documentation</Description>
+      <Amount>232.35</Amount>
+      <ProductCode>SRV007</ProductCode>
+    </Item>
+    <Item>
+      <Description>Data migration review</Description>
+      <Amount>263.60</Amount>
+      <ProductCode>SRV008</ProductCode>
+    </Item>
+    <Item>
+      <Description>Workflow configuration</Description>
+      <Amount>294.85</Amount>
+      <ProductCode>SRV009</ProductCode>
+    </Item>
+    <Item>
+      <Description>User training</Description>
+      <Amount>326.10</Amount>
+      <ProductCode>SRV010</ProductCode>
+    </Item>
+    <Item>
+      <Description>Release support</Description>
+      <Amount>357.35</Amount>
+      <ProductCode>SRV011</ProductCode>
+    </Item>
+    <Item>
+      <Description>Report generation</Description>
+      <Amount>388.60</Amount>
+      <ProductCode>SRV012</ProductCode>
+    </Item>
+  </Items>
+  <Summary>
+    <Subtotal>2063.95</Subtotal>
+    <Discount>0.00</Discount>
+    <Net>2063.95</Net>
+    <TaxRate>19%</TaxRate>
+    <Tax>392.15</Tax>
+    <Shipping>9.90</Shipping>
+    <Other>5.00</Other>
+    <Total>2471.00</Total>
+  </Summary>
+  <Processing>
+    <Priority>HIGH</Priority>
+    <ManualReview>true</ManualReview>
+  </Processing>
+</OrderRequest>

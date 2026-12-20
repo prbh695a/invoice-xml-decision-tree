@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='utf-8'?>
+<OrderRequest>
+  <Header>
+    <OrderNumber>INV-26-010</OrderNumber>
+    <Date>2026-11-20</Date>
+    <Customer>Cirquon Test GmbH</Customer>
+    <Currency>EUR</Currency>
+    <CustomerID>CUST010</CustomerID>
+    <Site>DR</Site>
+    <Region>EU</Region>
+    <Workflow>STANDARD</Workflow>
+  </Header>
+  <Items>
+    <Item>
+      <Description>Report generation</Description>
+      <Amount>164.70</Amount>
+      <ProductCode>SRV012</ProductCode>
+    </Item>
+    <Item>
+      <Description>Order data review</Description>
+      <Amount>195.95</Amount>
+      <ProductCode>SRV003</ProductCode>
+    </Item>
+    <Item>
+      <Description>Template configuration</Description>
+      <Amount>227.20</Amount>
+      <ProductCode>SRV004</ProductCode>
+    </Item>
+    <Item>
+      <Description>Automation testing</Description>
+      <Amount>258.45</Amount>
+      <ProductCode>SRV005</ProductCode>
+    </Item>
+    <Item>
+      <Description>Interface validation</Description>
+      <Amount>289.70</Amount>
+      <ProductCode>SRV006</ProductCode>
+    </Item>
+    <Item>
+      <Description>Technical documentation</Description>
+      <Amount>320.95</Amount>
+      <ProductCode>SRV007</ProductCode>
+    </Item>
+  </Items>
+  <Summary>
+    <Subtotal>1456.95</Subtotal>
+    <Discount>0.00</Discount>
+    <Net>1456.95</Net>
+    <TaxRate>19%</TaxRate>
+    <Tax>276.82</Tax>
+    <Shipping>9.90</Shipping>
+    <Other>0.00</Other>
+    <Total>1743.67</Total>
+  </Summary>
+  <Processing>
+    <Priority>HIGH</Priority>
+    <ManualReview>true</ManualReview>
+  </Processing>
+</OrderRequest>

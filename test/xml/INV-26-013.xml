@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<OrderRequest>
+  <Header>
+    <OrderNumber>INV-26-013</OrderNumber>
+    <Date>2026-12-06</Date>
+    <Customer>Hansevia Test GmbH</Customer>
+    <Currency>EUR</Currency>
+    <CustomerID>CUST013</CustomerID>
+    <Site>DR</Site>
+    <Region>EU</Region>
+    <Workflow>STANDARD</Workflow>
+  </Header>
+  <Items>
+    <Item>
+      <Description>Automation testing</Description>
+      <Amount>194.05</Amount>
+      <ProductCode>SRV005</ProductCode>
+    </Item>
+    <Item>
+      <Description>Interface validation</Description>
+      <Amount>225.30</Amount>
+      <ProductCode>SRV006</ProductCode>
+    </Item>
+    <Item>
+      <Description>Technical documentation</Description>
+      <Amount>256.55</Amount>
+      <ProductCode>SRV007</ProductCode>
+    </Item>
+    <Item>
+      <Description>Data migration review</Description>
+      <Amount>287.80</Amount>
+      <ProductCode>SRV008</ProductCode>
+    </Item>
+    <Item>
+      <Description>Workflow configuration</Description>
+      <Amount>319.05</Amount>
+      <ProductCode>SRV009</ProductCode>
+    </Item>
+  </Items>
+  <Summary>
+    <Subtotal>1282.75</Subtotal>
+    <Discount>25.00</Discount>
+    <Net>1257.75</Net>
+    <TaxRate>19%</TaxRate>
+    <Tax>238.97</Tax>
+    <Shipping>0.00</Shipping>
+    <Other>0.00</Other>
+    <Total>1496.72</Total>
+  </Summary>
+  <Processing>
+    <Priority>HIGH</Priority>
+    <ManualReview>true</ManualReview>
+  </Processing>
+</OrderRequest>

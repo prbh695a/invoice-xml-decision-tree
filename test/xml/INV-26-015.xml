@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='utf-8'?>
+<OrderRequest>
+  <Header>
+    <OrderNumber>INV-26-015</OrderNumber>
+    <Date>2026-12-10</Date>
+    <Customer>Voltquell Test GmbH</Customer>
+    <Currency>EUR</Currency>
+    <CustomerID>CUST015</CustomerID>
+    <Site>DR</Site>
+    <Region>EU</Region>
+    <Workflow>STANDARD</Workflow>
+  </Header>
+  <Items>
+    <Item>
+      <Description>Technical documentation</Description>
+      <Amount>208.15</Amount>
+      <ProductCode>SRV007</ProductCode>
+    </Item>
+    <Item>
+      <Description>Data migration review</Description>
+      <Amount>239.40</Amount>
+      <ProductCode>SRV008</ProductCode>
+    </Item>
+    <Item>
+      <Description>Workflow configuration</Description>
+      <Amount>270.65</Amount>
+      <ProductCode>SRV009</ProductCode>
+    </Item>
+    <Item>
+      <Description>User training</Description>
+      <Amount>301.90</Amount>
+      <ProductCode>SRV010</ProductCode>
+    </Item>
+    <Item>
+      <Description>Release support</Description>
+      <Amount>333.15</Amount>
+      <ProductCode>SRV011</ProductCode>
+    </Item>
+    <Item>
+      <Description>Report generation</Description>
+      <Amount>364.40</Amount>
+      <ProductCode>SRV012</ProductCode>
+    </Item>
+    <Item>
+      <Description>Archive recovery</Description>
+      <Amount>395.65</Amount>
+      <ProductCode>SRV001</ProductCode>
+    </Item>
+    <Item>
+      <Description>Schema audit</Description>
+      <Amount>426.90</Amount>
+      <ProductCode>SRV002</ProductCode>
+    </Item>
+    <Item>
+      <Description>Automation testing</Description>
+      <Amount>458.15</Amount>
+      <ProductCode>SRV005</ProductCode>
+    </Item>
+    <Item>
+      <Description>Interface validation</Description>
+      <Amount>489.40</Amount>
+      <ProductCode>SRV006</ProductCode>
+    </Item>
+  </Items>
+  <Summary>
+    <Subtotal>3487.75</Subtotal>
+    <Discount>12.50</Discount>
+    <Net>3475.25</Net>
+    <TaxRate>19%</TaxRate>
+    <Tax>660.30</Tax>
+    <Shipping>0.00</Shipping>
+    <Other>0.00</Other>
+    <Total>4135.55</Total>
+  </Summary>
+  <Processing>
+    <Priority>HIGH</Priority>
+    <ManualReview>true</ManualReview>
+  </Processing>
+</OrderRequest>

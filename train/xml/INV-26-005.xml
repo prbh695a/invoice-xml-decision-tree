@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='utf-8'?>
+<OrderRequest>
+  <Header>
+    <OrderNumber>INV-26-005</OrderNumber>
+    <Date>2026-11-10</Date>
+    <Customer>Fluxhain Test GmbH</Customer>
+    <Currency>EUR</Currency>
+    <CustomerID>CUST005</CustomerID>
+    <Site>DR</Site>
+    <Region>EU</Region>
+    <Workflow>STANDARD</Workflow>
+  </Header>
+  <Items>
+    <Item>
+      <Description>Technical documentation</Description>
+      <Amount>129.45</Amount>
+      <ProductCode>SRV007</ProductCode>
+    </Item>
+    <Item>
+      <Description>Data migration review</Description>
+      <Amount>160.70</Amount>
+      <ProductCode>SRV008</ProductCode>
+    </Item>
+    <Item>
+      <Description>Workflow configuration</Description>
+      <Amount>191.95</Amount>
+      <ProductCode>SRV009</ProductCode>
+    </Item>
+    <Item>
+      <Description>User training</Description>
+      <Amount>223.20</Amount>
+      <ProductCode>SRV010</ProductCode>
+    </Item>
+    <Item>
+      <Description>Release support</Description>
+      <Amount>254.45</Amount>
+      <ProductCode>SRV011</ProductCode>
+    </Item>
+    <Item>
+      <Description>Report generation</Description>
+      <Amount>285.70</Amount>
+      <ProductCode>SRV012</ProductCode>
+    </Item>
+  </Items>
+  <Summary>
+    <Subtotal>1245.45</Subtotal>
+    <Discount>12.50</Discount>
+    <Net>1232.95</Net>
+    <TaxRate>19%</TaxRate>
+    <Tax>234.26</Tax>
+    <Shipping>0.00</Shipping>
+    <Other>0.00</Other>
+    <Total>1467.21</Total>
+  </Summary>
+  <Processing>
+    <Priority>HIGH</Priority>
+    <ManualReview>true</ManualReview>
+  </Processing>
+</OrderRequest>

@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<OrderRequest>
+  <Header>
+    <OrderNumber>INV-26-016</OrderNumber>
+    <Date>2026-12-12</Date>
+    <Customer>Isarbyte Test GmbH</Customer>
+    <Currency>EUR</Currency>
+    <CustomerID>CUST011</CustomerID>
+    <Site>DR</Site>
+    <Region>EU</Region>
+    <Workflow>STANDARD</Workflow>
+  </Header>
+  <Items>
+    <Item>
+      <Description>Interface validation</Description>
+      <Amount>112.35</Amount>
+      <ProductCode>SRV006</ProductCode>
+    </Item>
+    <Item>
+      <Description>Technical documentation</Description>
+      <Amount>134.10</Amount>
+      <ProductCode>SRV007</ProductCode>
+    </Item>
+  </Items>
+  <Summary>
+    <Subtotal>246.45</Subtotal>
+    <Discount>0.00</Discount>
+    <Net>246.45</Net>
+    <TaxRate>19%</TaxRate>
+    <Tax>46.83</Tax>
+    <Shipping>0.00</Shipping>
+    <Other>0.00</Other>
+    <Total>293.28</Total>
+  </Summary>
+  <Processing>
+    <Priority>NORMAL</Priority>
+    <ManualReview>true</ManualReview>
+  </Processing>
+</OrderRequest>

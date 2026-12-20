@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='utf-8'?>
+<OrderRequest>
+  <Header>
+    <OrderNumber>INV-26-012</OrderNumber>
+    <Date>2026-12-04</Date>
+    <Customer>Albenox Test GmbH</Customer>
+    <Currency>EUR</Currency>
+    <CustomerID>CUST012</CustomerID>
+    <Site>DR</Site>
+    <Region>EU</Region>
+    <Workflow>STANDARD</Workflow>
+  </Header>
+  <Items>
+    <Item>
+      <Description>Schema audit</Description>
+      <Amount>187.00</Amount>
+      <ProductCode>SRV002</ProductCode>
+    </Item>
+    <Item>
+      <Description>Automation testing</Description>
+      <Amount>218.25</Amount>
+      <ProductCode>SRV005</ProductCode>
+    </Item>
+    <Item>
+      <Description>Interface validation</Description>
+      <Amount>249.50</Amount>
+      <ProductCode>SRV006</ProductCode>
+    </Item>
+  </Items>
+  <Summary>
+    <Subtotal>654.75</Subtotal>
+    <Discount>12.50</Discount>
+    <Net>642.25</Net>
+    <TaxRate>19%</TaxRate>
+    <Tax>122.03</Tax>
+    <Shipping>9.90</Shipping>
+    <Other>0.00</Other>
+    <Total>774.18</Total>
+  </Summary>
+  <Processing>
+    <Priority>NORMAL</Priority>
+    <ManualReview>true</ManualReview>
+  </Processing>
+</OrderRequest>

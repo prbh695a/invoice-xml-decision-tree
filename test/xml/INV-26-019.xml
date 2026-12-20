@@ -1,0 +1,69 @@
+<?xml version='1.0' encoding='utf-8'?>
+<OrderRequest>
+  <Header>
+    <OrderNumber>INV-26-019</OrderNumber>
+    <Date>2026-12-15</Date>
+    <Customer>Kiefernix Test GmbH</Customer>
+    <Currency>EUR</Currency>
+    <CustomerID>CUST014</CustomerID>
+    <Site>DR</Site>
+    <Region>EU</Region>
+    <Workflow>STANDARD</Workflow>
+  </Header>
+  <Items>
+    <Item>
+      <Description>Workflow configuration</Description>
+      <Amount>130.80</Amount>
+      <ProductCode>SRV009</ProductCode>
+    </Item>
+    <Item>
+      <Description>User training</Description>
+      <Amount>152.55</Amount>
+      <ProductCode>SRV010</ProductCode>
+    </Item>
+    <Item>
+      <Description>Release support</Description>
+      <Amount>174.30</Amount>
+      <ProductCode>SRV011</ProductCode>
+    </Item>
+    <Item>
+      <Description>Report generation</Description>
+      <Amount>196.05</Amount>
+      <ProductCode>SRV012</ProductCode>
+    </Item>
+    <Item>
+      <Description>Archive recovery</Description>
+      <Amount>217.80</Amount>
+      <ProductCode>SRV001</ProductCode>
+    </Item>
+    <Item>
+      <Description>Schema audit</Description>
+      <Amount>239.55</Amount>
+      <ProductCode>SRV002</ProductCode>
+    </Item>
+    <Item>
+      <Description>Automation testing</Description>
+      <Amount>261.30</Amount>
+      <ProductCode>SRV005</ProductCode>
+    </Item>
+    <Item>
+      <Description>Interface validation</Description>
+      <Amount>283.05</Amount>
+      <ProductCode>SRV006</ProductCode>
+    </Item>
+  </Items>
+  <Summary>
+    <Subtotal>1655.40</Subtotal>
+    <Discount>0.00</Discount>
+    <Net>1655.40</Net>
+    <TaxRate>19%</TaxRate>
+    <Tax>314.53</Tax>
+    <Shipping>9.90</Shipping>
+    <Other>5.00</Other>
+    <Total>1984.83</Total>
+  </Summary>
+  <Processing>
+    <Priority>HIGH</Priority>
+    <ManualReview>true</ManualReview>
+  </Processing>
+</OrderRequest>
